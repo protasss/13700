@@ -1,5 +1,5 @@
 // Вставь в Scriptable один раз.
-const URL = "https://raw.githubusercontent.com/egorprotasov19062006protasov-byte/13700/main/widget.js";
+const URL = "https://raw.githubusercontent.com/protasss/13700/main/widget.js";
 const fm = FileManager.local();
 const file = fm.joinPath(fm.documentsDirectory(), "widget-cache.js");
 
